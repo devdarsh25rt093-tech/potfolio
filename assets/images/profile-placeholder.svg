@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" fill="none">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151928"/>
+      <stop offset="100%" stop-color="#0b0d14"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="90" y1="90" x2="390" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#3b82f6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0b0d14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="540" rx="28" fill="url(#cardGrad)"/>
+  <rect width="480" height="540" rx="28" fill="url(#glow)"/>
+  <g opacity="0.14" stroke="#94a3b8" stroke-width="1">
+    <path d="M0 90H480M0 180H480M0 270H480M0 360H480M0 450H480"/>
+    <path d="M96 0V540M192 0V540M288 0V540M384 0V540"/>
+  </g>
+  <circle cx="240" cy="215" r="118" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+  <circle cx="240" cy="215" r="96" fill="#131726" stroke="url(#accentGrad)" stroke-width="2.5"/>
+  <!-- Stylized Developer Avatar -->
+  <circle cx="240" cy="186" r="40" fill="#1e2438" stroke="#c4b5fd" stroke-width="2"/>
+  <path d="M174 282C174 247 203.5 224 240 224C276.5 224 306 247 306 282" fill="#1e2438" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Code badge -->
+  <rect x="130" y="366" width="220" height="68" rx="14" fill="#111524" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="152" cy="388" r="4.5" fill="#ef4444"/>
+  <circle cx="167" cy="388" r="4.5" fill="#f59e0b"/>
+  <circle cx="182" cy="388" r="4.5" fill="#10b981"/>
+  <rect x="150" y="405" width="90" height="7" rx="3.5" fill="#8b5cf6" opacity="0.85"/>
+  <rect x="248" y="405" width="76" height="7" rx="3.5" fill="#3b82f6" opacity="0.7"/>
+  <text x="240" y="482" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14" letter-spacing="1.5">REPLACE WITH YOUR PHOTO</text>
+</svg>

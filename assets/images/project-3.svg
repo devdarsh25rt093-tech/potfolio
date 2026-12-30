@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141326"/>
+      <stop offset="100%" stop-color="#090a10"/>
+    </linearGradient>
+    <linearGradient id="p3acc" x1="100" y1="80" x2="540" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#p3bg)"/>
+  <circle cx="320" cy="200" r="150" fill="#8b5cf6" fill-opacity="0.14"/>
+  <!-- CLI & Code Editor Mockup -->
+  <rect x="70" y="54" width="500" height="292" rx="16" fill="#0f1322" stroke="#2e3654" stroke-width="2"/>
+  <rect x="70" y="54" width="500" height="38" rx="16" fill="#171c30"/>
+  <circle cx="96" cy="73" r="5" fill="#ef4444"/>
+  <circle cx="114" cy="73" r="5" fill="#f59e0b"/>
+  <circle cx="132" cy="73" r="5" fill="#10b981"/>
+  <text x="320" y="77" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">devpulse-cli — zsh</text>
+  <text x="102" y="132" fill="#a78bfa" font-family="monospace" font-size="15">$ devpulse analyze ./src --perf</text>
+  <text x="102" y="164" fill="#34d399" font-family="monospace" font-size="14">✓ Bundle size: 14.2 kB (gzipped)</text>
+  <text x="102" y="192" fill="#60a5fa" font-family="monospace" font-size="14">✓ Lighthouse score: 100 / 100</text>
+  <text x="102" y="220" fill="#cbd5e1" font-family="monospace" font-size="14">→ Zero runtime dependencies detected</text>
+  <rect x="102" y="248" width="436" height="66" rx="10" fill="#161d33" stroke="url(#p3acc)" stroke-width="1.5"/>
+  <rect x="122" y="268" width="260" height="8" rx="4" fill="url(#p3acc)"/>
+  <rect x="122" y="288" width="180" height="8" rx="4" fill="#334155"/>
+</svg>
